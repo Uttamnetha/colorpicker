@@ -12,7 +12,7 @@ function ColorPicker(){
         <div className="color_picker_body" style={{backgroundColor:color}}>
             <h2>Selected color : {color}</h2>
         </div>
-        <label> Select the Color :
+        <label> Select the Color in format :
             <input type="color" value={color} onChange={changeColor} />
         </label>
     </div>)
